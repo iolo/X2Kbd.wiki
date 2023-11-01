@@ -2,6 +2,7 @@ Welcome to the X2Kbd wiki!
 
 ### References:
 
+* [PS/2 Keyboard/Mouse Protocol](PS2_Protocol.pdf)
 * https://github.com/cloudree/X2Kbd : x2 keyboard -> arduino -> usb
 * https://github.com/Harvie/ps2dev ps2 <-> arduino
 * https://github.com/freedelity/ps2-keyboard/ ps2 <-> arduino
